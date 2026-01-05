@@ -1,0 +1,5 @@
+{
+  "name": "Particle Lenia Live",
+  "description": "An interactive, real-time simulation of Particle Lenia, a continuous cellular automaton that exhibits life-like behaviors.",
+  "requestFramePermissions": []
+}
